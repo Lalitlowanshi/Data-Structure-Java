@@ -21,3 +21,32 @@ class Solution {
         return ans;
     }
 }
+
+
+
+
+
+
+// Another Solution.........
+
+
+
+// class Solution {
+//     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
+//         int n = bulbs.size();
+//         HashMap<Integer, Integer> map = new HashMap<>();
+//         List<Integer> ans = new LinkedList<>();
+
+//         for(int i=0; i<n; i++){
+//             map.put(bulbs.get(i), map.getOrDefault(bulbs.get(i), 0)+1);
+//         }
+        
+//         for(Map.Entry<Integer, Integer> e : map.entrySet()){
+//             if(e.getValue() % 2 != 0){
+//                 ans.add(e.getKey());
+//             }
+//         }
+//         Collections.sort(ans);
+//         return ans;
+//     }
+// }
